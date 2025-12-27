@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Music Ui</title>
+        <style>
+            body{
+                background: linear-gradient(135deg, #f6d365, #fda085);
+                height: 100vh;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+            .title{
+                text-align: center;
+                font-family: Arial;
+                font-size: 30px;
+                color: #4a2c2a;
+            }
+            .img{
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                gap:20px;
+            }
+            
+            .img-right img{
+                width: 300px;
+                height: 300px;
+                border-radius: 500px;
+                object-fit: cover;
+                box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+            }
+           .buttons{
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 20px;
+            }
+            button{
+                padding: 10px 18px;
+                border: none;
+                border-radius: 30px;
+                font-size: 14px;
+                cursor: pointer;
+                color: #4a2c2a;
+                font-weight: 600;
+                transition: all 0.2s ease;
+            }
+            button:hover{
+                opacity: 0.85;
+                transform: translateY(-2px);
+            }
+            .previous{
+                background-color: #ffe0b2;
+            }
+            .pause{
+                background-color: #dcedc8;
+            }
+            .next{
+                background-color: #f8bbd0;
+            }
+        </style>
+    </head>
+    <body>
+        <section class="img">
+            <div class="img-right">
+                <p class="title">Album Song</p>
+                <img src="c:\Users\sandh\OneDrive\Desktop\html-css\elegant-musical-notes-music-chord-background_1017-20759.avif" alt="Music image">
+            </div>
+            <p>0:45 ──────────────── 3:20</p>
+</p>
+            <div class="buttons">
+                <button class="previous">⏮</button>
+                <button class="pause">⏸</button>
+                <button class="next">⏭</button>
+            </div>
+        </section>
+    </body>
+</html>
